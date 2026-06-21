@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>cd ~/projects</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="matrix-canvas"></canvas>
+
+  <div class="page-wrap">
+    <nav class="terminal-nav">
+      <a href="index.html" class="nav-prompt">
+        <span class="user">pizzahost@portfolio</span>:~$<span class="cursor"></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">home</a></li>
+        <li><a href="projects.html">projects</a></li>
+        <li><a href="about.html">about</a></li>
+        <li><a href="contact.html">contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <p class="section-label"><span class="prompt-char">$</span> ls ./projects</p>
+      <h2>Projects <span class="bracket">// 5 found</span></h2>
+      <p class="muted" style="max-width:560px;">
+        A handful of things I've built. Make sure to checkout my github
+        for more of my projects I've built :)
+      </p>
+
+      <div class="project-grid">
+
+        <a href="https://github.com/PizzaKing29/Port-Scanner" class="project-card">
+          <div class="project-thumb"></div>
+          <div class="project-body">
+            <div class="project-filename">project_01/</div>
+            <div class="project-title">Port Scanner</div>
+            <p class="project-desc">
+              I built this project to scan a range of ports given on an IP address.
+              I build this project to make things faster for me in developing my homelab
+              and for fun.
+            </p>
+            <div class="tag-row">
+              <span class="tag">C#</span>
+              <span class="tag">CLI</span>
+              <span class="tag">Productivity Tool</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://github.com/PizzaKing29/URL-Shortener" class="project-card">
+          <div class="project-thumb"></div>
+          <div class="project-body">
+            <div class="project-filename">project_02/</div>
+            <div class="project-title">URL Shortener</div>
+            <p class="project-desc">
+              This project aims to share links with friends easier, by
+              shortening a long URL into a more sharable one.
+            </p>
+            <div class="tag-row">
+              <span class="tag">C#</span>
+              <span class="tag">ASP.NET Core API</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://github.com/PizzaKing29/DNS-Switcher" class="project-card">
+          <div class="project-thumb"></div>
+          <div class="project-body">
+            <div class="project-filename">project_03/</div>
+            <div class="project-title">DNS Switcher Script</div>
+            <p class="project-desc">
+              This project was built to swap DNS servers every 30 seconds
+              for the lowest latency while browsing the web or any other DNS related things.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Powershell</span>
+              <span class="tag">Script</span>
+            </div>
+          </div>
+        </a>
+
+        
+        <a href="https://github.com/PizzaKing29/USB-Logger" class="project-card">
+          <div class="project-thumb"></div>
+          <div class="project-body">
+            <div class="project-filename">project_04/</div>
+            <div class="project-title">USB Logger</div>
+            <p class="project-desc">
+              This tool logs current usb inputs, this is useful to identify
+              any unknown usb inputs that you werent aware of. 
+            </p>
+            <div class="tag-row">
+              <span class="tag">Powershell</span>
+              <span class="tag">Script</span>
+            </div>
+          </div>
+        </a>
+
+
+        <a href="https://github.com/PizzaKing29/Pacman-Project" class="project-card">
+          <div class="project-thumb"></div>
+          <div class="project-body">
+            <div class="project-filename">project_05/</div>
+            <div class="project-title">Pacman Website</div>
+            <p class="project-desc">
+              A website I made for my Web Programming Final about pacman!
+            </p>
+            <div class="tag-row">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JS</span>
+              <span class="tag">Website</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </main>
+
+    <footer>
+      pizzahost.net &middot; built with HTML / CSS / JS &middot; <span id="year"></span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>cd ~/home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="matrix-canvas"></canvas>
+
+  <div class="page-wrap">
+    <nav class="terminal-nav">
+      <a href="index.html" class="nav-prompt">
+        <span class="user">pizzahost@portfolio</span>:~$<span class="cursor"></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">home</a></li>
+        <li><a href="projects.html">projects</a></li>
+        <li><a href="about.html">about</a></li>
+        <li><a href="contact.html">contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <p class="section-label"><span class="prompt-char">$</span> whoami</p>
+        <h1>pizzaking29</h1>
+        <p class="hero-tagline">
+          19-year-old developer based in <span class="highlight">Minnesota</span>.
+          I build things, break things, then fix them — mostly in
+          <span class="highlight">Python</span>, <span class="highlight">JavaScript</span>,
+          <span class="highlight">Java</span>, and <span class="highlight">C#</span>.
+          This is where my projects live.
+        </p>
+
+        <div class="btn-row">
+          <a href="projects.html" class="btn">view projects</a>
+          <a href="contact.html" class="btn btn-ghost">get in touch</a>
+        </div>
+
+        <div class="quick-info">
+          <div>
+            <span class="label">Location</span>
+            <span class="value">Minnesota, US</span>
+          </div>
+          <div>
+            <span class="label">Status</span>
+            <span class="value">Open to opportunities</span>
+          </div>
+          <div>
+            <span class="label">Focus</span>
+            <span class="value">Software Development</span>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <p class="section-label"><span class="prompt-char">$</span> cat readme.txt</p>
+        <div class="code-block">
+<span class="kw">const</span> dev = {
+  languages: [<span class="str">"Python"</span>, <span class="str">"JavaScript"</span>, <span class="str">"Java"</span>, <span class="str">"C#"</span>, <span class="str">"Powershell"</span>],
+  currently_building: <span class="str">"a homelab"</span>,
+  always_down_for: <span class="str">"a new project idea"</span>
+};
+        </div>
+        <p class="muted">
+          Want the full breakdown of what I work with? Head to the
+          <a href="about.html">about page</a>. Looking for something I've actually built?
+          Check out <a href="projects.html">projects</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      pizzahost.net &middot; built with HTML / CSS / JS &middot; <span id="year"></span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
